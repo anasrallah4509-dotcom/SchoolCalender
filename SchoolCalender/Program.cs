@@ -14,11 +14,6 @@ namespace SchoolCalender
             Menu(oggi, "CALENDARIO SCOLASTICO VACANZE");
         }
 
-
-        /*
-         * Chiedere quale evento maggiore si desidera calcolare e stampare il numero di giorni mancanti a tale evento.
-         * Altrimenti stampare la data della vacanza più recente e eventualmente la durata della vacanza.
-         */
         private static void Menu(DateTime oggi, string titolo)
         {
             string scelta = " ";
@@ -63,9 +58,6 @@ namespace SchoolCalender
             } while (scelta.ToLower() != "q");
         }
 
-        /*
-        * Sospensione lezzioni 
-        */
         private static void PausaLezioni(DateTime oggi)
         {
             Console.Clear();
@@ -103,7 +95,7 @@ namespace SchoolCalender
         }
 
         /*
-        * Vacanze pasquali: dal 25/03/2027 al 30/03/2027
+        * Vacanze pasqua: dal 25/03/2027 al 30/03/2027
         */
         private static void Pasqua(DateTime oggi)
         {
